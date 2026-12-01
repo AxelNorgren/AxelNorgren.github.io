@@ -62,7 +62,7 @@ Developed an Input-Output model and compiled macroeconomic forecasts.
 
 ## Teaching
 
-**Lecturer, Microeconomics** — Linköping University *(Autumn 2025)*  
+**Lecturer, Microeconomics** — Linköping University *(Autumn 2025 & 2026)*  
 Held lectures for 100+ students. Supervised student presentations, corrected group assignments and exam questions.
 
 **Co-supervisor, Master Thesis** — Linköping University *(Jan–June 2026)*  
